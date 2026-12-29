@@ -91,7 +91,7 @@ export class DashboardService {
         .innerJoin(items, eq(items.id, stockMovements.itemId))
         .innerJoin(locations, eq(locations.id, stockMovements.locationId))
         .orderBy(desc(stockMovements.createdAt))
-        .limit(10),
+        .limit(5),
       this.db
         .select({
           itemId: items.id,
